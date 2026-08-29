@@ -21,6 +21,8 @@
 
 **快速开始**：`openclaw skills install ./short-drama-director --as short-drama-director`，完整规则与指令见 [`short-drama-director/SKILL.md`](short-drama-director/SKILL.md)。
 
+**Cursor 用户零安装**：本仓库已内置项目级技能（[`.cursor/skills/short-drama-director/`](.cursor/skills/short-drama-director/SKILL.md)），用 Cursor 打开本仓库即自动加载，云端 Agent 同样生效；如需跨项目使用，把技能包复制到 `~/.cursor/skills/` 即可：`mkdir -p ~/.cursor/skills && cp -r ./short-drama-director ~/.cursor/skills/`。
+
 旧版 V5.0.2 与空间导演 V3 已归档至独立仓库：[**manju-laoli-skill-legacy**](https://github.com/lixiaoxiao9888-create/manju-laoli-skill-legacy)。
 
 ---
@@ -43,6 +45,8 @@ The pipeline: *novel analysis → gated screenwriting → dialogue diagnosis →
 
 **Quick start**: `openclaw skills install ./short-drama-director --as short-drama-director`. Full rules & commands live in [`short-drama-director/SKILL.md`](short-drama-director/SKILL.md).
 
+**Cursor users — zero install**: this repo ships the skill as a project skill ([`.cursor/skills/short-drama-director/`](.cursor/skills/short-drama-director/SKILL.md)), auto-loaded when you open the repo in Cursor (Cloud Agents included). To use it across other projects, copy the package to `~/.cursor/skills/`: `mkdir -p ~/.cursor/skills && cp -r ./short-drama-director ~/.cursor/skills/`.
+
 Previous V5.0.2 and Space Director V3 are archived in the separate repo: [**manju-laoli-skill-legacy**](https://github.com/lixiaoxiao9888-create/manju-laoli-skill-legacy).
 
 ---
@@ -51,6 +55,8 @@ Previous V5.0.2 and Space Director V3 are archived in the separate repo: [**manj
 
 ```
 lixiaoxiao9888-create/manju-laoli-skill/
+├── .cursor/skills/
+│   └── short-drama-director/      # Cursor project skill (auto-loaded; synced copy of the main package)
 └── short-drama-director/          # V6.0 main package (23 files)
     ├── SKILL.md                   # Router + working method + module index
     ├── references/                # 18 professional rulebooks
